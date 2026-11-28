@@ -1,0 +1,47 @@
+DGROPOO - MOJO DOJO CASA HAUS
+Entrega preparada el 28 de noviembre de 2026
+
+JUGAR
+1. Extraer TODO DGROPOO.zip en una carpeta con permiso de escritura.
+2. Abrir JUGAR.cmd. No mover el ejecutable fuera de sus recursos.
+3. Se incluye Release x64 y sus DLL de ejecucion. No requiere Blender ni Visual Studio para jugar.
+   Requiere Windows x64 y controlador grafico con soporte OpenGL adecuado.
+
+CONTROLES
+WASD: movimiento. Raton: mirar. Clic izquierdo o F: golpear.
+E: recoger carne/Knuckles, construir o colocar huesos segun cercania.
+1: puno. 2: bate. 3: Knuckles. P: cambiar vista.
+Espacio: salto original. R: reiniciar. C: mostrar colisiones. Esc: liberar raton.
+
+OBJETIVO
+Romper cajas para conseguir materiales. Madera y metal dan 3 a 6 unidades.
+Construir picos con 5 maderas o torretas con 5 metales.
+Buscar Knuckles dentro de la cueva. Los zombis hacen 10 de danio y su carne cura 5.
+Durante lluvia pueden salir huesos del loot. Llevar 6 al altar rodeado de agua y vencer al dragon.
+
+ABRIR Y COMPILAR CODIGO
+Solucion: Proyecto/DemoTemplateOGL/DemoTemplateOGL.sln
+Configuracion verificada: Release / x64 / MSVC v145 / Windows SDK / C++17.
+COMPILAR.cmd busca MSBuild mediante vswhere y compila esa solucion.
+Requiere Visual Studio con Desarrollo de escritorio con C++ y toolset v145.
+Si se usa otro toolset, retargetear en Visual Studio y recompilar.
+El post-build actualiza el ejecutable que usa JUGAR.cmd y copia sus DLL al directorio de salida.
+F5 usa como directorio de trabajo la carpeta del proyecto para encontrar los assets.
+
+LEER
+Documentos/01_Guia_del_proyecto_y_POO.docx
+Documentos/02_Resumen_de_presentaciones.docx
+La guia tiene el mapa de archivos, los cuatro principios de POO, los cambios, exportaciones y rubrica.
+Tambien se conserva la guia por partes en Proyecto/.../Tutoriales/GUIA_ACTUAL.
+Verificacion contiene evidencia de las pruebas realizadas en esta computadora.
+
+RUBRICA
+No se afirma cumplimiento al 100 por ciento. Pendientes o parciales:
+posiciones aleatorias de modelos, diferencia explicita interior/exterior,
+alcance de clases por tipo y navegacion completa probada con gamepad.
+El loot aleatorio NO equivale a posiciones aleatorias.
+
+ENTREGAR
+Subir DGROPOO.zip a Teams o proporcionar una liga a un proyecto en GitHub, segun el encargo.
+Se excluyeron .vs, respaldos e intermediarios. El original en Downloads/POO no se elimino.
+No se ha subido ni publicado este proyecto automaticamente.

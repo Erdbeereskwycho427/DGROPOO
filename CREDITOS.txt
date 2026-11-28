@@ -1,0 +1,11 @@
+Plantilla base: carlosmax3D/FullDemoTemplateOGL
+https://github.com/carlosmax3D/FullDemoTemplateOGL
+Lluvia adaptada de feature/rainSystem y controles basados en las capacidades de la plantilla.
+Bibliotecas: Assimp, FreeImage, FreeType, GLM, GLAD, GLEW y GLFW.
+Avisos y licencias disponibles se conservan en Proyecto/ExternalResources.
+
+Modelos de terceros: proceden de los recursos descargados por el usuario; no son creaciones originales de este codigo.
+La captura de Wall with Gates identifica a Gunnar Correa y la licencia CC Attribution.
+No se dispone aqui de una lista completa de enlaces de todos los autores de los modelos.
+Conservar o completar los creditos originales antes de una publicacion publica.
+Los editables propios y adaptados se conservan en Arte. La guia distingue la plantilla de los cambios del juego.

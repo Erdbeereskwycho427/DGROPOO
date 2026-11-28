@@ -1,0 +1,1 @@
+Editables de origen conservados. Los GLB de models/mojo incluyen ajustes posteriores hechos para el juego. Reexportar un original sin repetir esos ajustes puede recuperar cercas fijas o cambiar entradas, escalas y colisiones. Arte/ManoNegan, PicosCasa y Zombi contiene los editables preparados de esas partes.

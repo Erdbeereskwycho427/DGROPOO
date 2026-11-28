@@ -1,0 +1,39 @@
+{
+  "fecha": "2026-11-28",
+  "compilacion": "Debug/x64 PASS",
+  "equipo": "37 PASS, 0 FAIL",
+  "combate": "19 PASS, 0 FAIL",
+  "estructuras": "141 pasos, 21 paredes, objetos conservados",
+  "runtime": "sin infracciones de acceso ni excepciones sin controlar",
+  "fps_observados": [
+    97,
+    117,
+    123,
+    137,
+    125,
+    136,
+    119,
+    134
+  ],
+  "controles": {
+    "F": "golpear",
+    "E": "recoger",
+    "1": "puno",
+    "2": "bate",
+    "3": "Knuckles",
+    "P": "cambiar vista",
+    "R": "reiniciar"
+  },
+  "danio": {
+    "puno": 25,
+    "bate": 50,
+    "Knuckles": 100
+  },
+  "vida_zombi": 100,
+  "animacion": {
+    "duracion_segundos": 0.45,
+    "contacto_segundos": 0.18,
+    "geometria_brazo": "4 cubos / 48 triangulos"
+  },
+  "originales_glb": "sin modificar"
+}

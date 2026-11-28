@@ -1,0 +1,119 @@
+{
+  "textures": [
+    {
+      "image": 0,
+      "original_bits": 24,
+      "old_channel_calculation": 3,
+      "new_channels": 4
+    },
+    {
+      "image": 1,
+      "original_bits": 1,
+      "old_channel_calculation": 0,
+      "new_channels": 4
+    },
+    {
+      "image": 2,
+      "original_bits": 8,
+      "old_channel_calculation": 1,
+      "new_channels": 4
+    },
+    {
+      "image": 3,
+      "original_bits": 4,
+      "old_channel_calculation": 0,
+      "new_channels": 4
+    },
+    {
+      "image": 4,
+      "original_bits": 24,
+      "old_channel_calculation": 3,
+      "new_channels": 4
+    },
+    {
+      "image": 5,
+      "original_bits": 8,
+      "old_channel_calculation": 1,
+      "new_channels": 4
+    },
+    {
+      "image": 6,
+      "original_bits": 24,
+      "old_channel_calculation": 3,
+      "new_channels": 4
+    },
+    {
+      "image": 7,
+      "original_bits": 32,
+      "old_channel_calculation": 4,
+      "new_channels": 4
+    },
+    {
+      "image": 8,
+      "original_bits": 8,
+      "old_channel_calculation": 1,
+      "new_channels": 4
+    },
+    {
+      "image": 9,
+      "original_bits": 24,
+      "old_channel_calculation": 3,
+      "new_channels": 4
+    },
+    {
+      "image": 10,
+      "original_bits": 24,
+      "old_channel_calculation": 3,
+      "new_channels": 4
+    },
+    {
+      "image": 11,
+      "original_bits": 8,
+      "old_channel_calculation": 1,
+      "new_channels": 4
+    },
+    {
+      "image": 12,
+      "original_bits": 24,
+      "old_channel_calculation": 3,
+      "new_channels": 4
+    },
+    {
+      "image": 13,
+      "original_bits": 24,
+      "old_channel_calculation": 3,
+      "new_channels": 4
+    },
+    {
+      "image": 14,
+      "original_bits": 8,
+      "old_channel_calculation": 1,
+      "new_channels": 4
+    },
+    {
+      "image": 15,
+      "original_bits": 24,
+      "old_channel_calculation": 3,
+      "new_channels": 4
+    },
+    {
+      "image": 16,
+      "original_bits": 1,
+      "old_channel_calculation": 0,
+      "new_channels": 4
+    },
+    {
+      "image": 17,
+      "original_bits": 8,
+      "old_channel_calculation": 1,
+      "new_channels": 4
+    }
+  ],
+  "runtime": {
+    "models": "15/15",
+    "debug_seconds": 60.1,
+    "access_violations": 0,
+    "unhandled_exceptions": 0,
+    "status": "PASS"
+  }
+}
