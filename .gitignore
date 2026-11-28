@@ -1,0 +1,6 @@
+**/.vs/
+/Proyecto/DemoTemplateOGL/x64/
+/Proyecto/DemoTemplateOGL/DemoTemplateOGL/x64/
+*.vcxproj.user
+*.log
+/Proyecto/DemoTemplateOGL/DemoTemplateOGL/*.png

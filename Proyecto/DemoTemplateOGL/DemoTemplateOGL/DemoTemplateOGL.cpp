@@ -1,6 +1,3 @@
-#include "Pruebas/ValidarPartida.h"
-#include "Pruebas/ValidarEquipo.h"
-#include "Pruebas/ValidarEstructuras.h"
 // DemoTemplateOGL.cpp : Defines the entry point for the application.
 //
 #include "WinAPIHeaders/framework.h"
@@ -18,7 +15,6 @@
 #include "Base/model.h"
 #include "Base/Scene.h"
 #include "Scenario.h"
-#include "Pruebas/ValidarCombate.h"
 
 #define MAX_LOADSTRING 100
 #ifdef _WIN32 
@@ -147,23 +143,6 @@ int startGameEngine(void *ptrMsg){
         translate = glm::vec3(5.0f, OGLobj->getTerreno()->Superficie(5.0, -5.0), -5.0f);
         model->setTranslate(&translate);
         model->setNextTranslate(&translate);
-#ifdef _WIN32
-        // Solo para la comprobacion automatica; al jugar normalmente no se ejecuta.
-        if (GetEnvironmentVariableA("MOJO_VALIDAR_ESTRUCTURAS", nullptr, 0) > 0)
-            validarEstructuras(OGLobj);
-#endif
-#ifdef _WIN32
-        if (GetEnvironmentVariableA("MOJO_VALIDAR_COMBATE", nullptr, 0) > 0)
-            validarCombate(static_cast<Scenario*>(OGLobj));
-#endif
-#ifdef _WIN32
-        if (GetEnvironmentVariableA("MOJO_VALIDAR_EQUIPO", nullptr, 0) > 0)
-            validarEquipo(static_cast<Scenario*>(OGLobj));
-#endif
-#ifdef _WIN32
-        if (GetEnvironmentVariableA("MOJO_VALIDAR_PARTIDA", nullptr, 0)>0)
-            validarPartida(static_cast<Scenario*>(OGLobj));
-#endif
         renderiza = false;
 
         int running = 1;

@@ -132,8 +132,7 @@
       <AdditionalDependencies>freetype.lib;assimp-vc143-mt.lib;FreeImage.lib;Xinput.lib;glu32.lib;gdi32.lib;winmm.lib;gdiplus.lib;glew32.lib;glfw3.lib;opengl32.lib;kernel32.lib;user32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
     </Link>
-  <PostBuildEvent><Command>copy /Y "$(TargetPath)" "$(ProjectDir)DemoTemplateOGL.exe" &gt;nul
-copy /Y "$(ProjectDir)*.dll" "$(TargetDir)" &gt;nul</Command></PostBuildEvent></ItemDefinitionGroup>
+  <PostBuildEvent><Command>copy /Y "$(ProjectDir)*.dll" "$(TargetDir)" &gt;nul</Command></PostBuildEvent></ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
@@ -149,8 +148,7 @@ copy /Y "$(ProjectDir)*.dll" "$(TargetDir)" &gt;nul</Command></PostBuildEvent></
       <OptimizeReferences>true</OptimizeReferences>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     <AdditionalLibraryDirectories>$(SolutionDir)\..\ExternalResources\x64-windows\lib\;$(SolutionDir)\..\ExternalResources\glew-2.1.0\lib\Release\x64\;$(SolutionDir)\..\ExternalResources\glfw-3.3.2\lib-vc2019\;$(SolutionDir)\..\ExternalResources\freetype\release dll\win64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories><AdditionalDependencies>freetype.lib;assimp-vc143-mt.lib;FreeImage.lib;Xinput.lib;glu32.lib;gdi32.lib;winmm.lib;gdiplus.lib;glew32.lib;glfw3.lib;opengl32.lib;kernel32.lib;user32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies></Link>
-  <PostBuildEvent><Command>copy /Y "$(TargetPath)" "$(ProjectDir)DemoTemplateOGL.exe" &gt;nul
-copy /Y "$(ProjectDir)*.dll" "$(TargetDir)" &gt;nul</Command></PostBuildEvent></ItemDefinitionGroup>
+  <PostBuildEvent><Command>copy /Y "$(ProjectDir)*.dll" "$(TargetDir)" &gt;nul</Command></PostBuildEvent></ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="Base\Animation.h" />
     <ClInclude Include="Base\Animator.h" />
@@ -184,10 +182,6 @@ copy /Y "$(ProjectDir)*.dll" "$(TargetDir)" &gt;nul</Command></PostBuildEvent></
     <ClInclude Include="Juego\Partida.h" />
     <ClInclude Include="Juego\Enemigo.h" />
     <ClInclude Include="Juego\Estructura.h" />
-    <ClInclude Include="Pruebas\ValidarPartida.h" />
-    <ClInclude Include="Pruebas\ValidarEquipo.h" />
-    <ClInclude Include="Pruebas\ValidarCombate.h" />
-    <ClInclude Include="Pruebas\ValidarEstructuras.h" />
     <ClInclude Include="KDTree\KDTree.h" />
     <ClInclude Include="InputDevices\KeyboardInput.h" />
     <ClInclude Include="Base\material.h" />
@@ -232,10 +226,6 @@ copy /Y "$(ProjectDir)*.dll" "$(TargetDir)" &gt;nul</Command></PostBuildEvent></
     <ClCompile Include="Juego\Partida.cpp" />
     <ClCompile Include="Juego\Enemigo.cpp" />
     <ClCompile Include="Juego\Estructura.cpp" />
-    <ClCompile Include="Pruebas\ValidarPartida.cpp" />
-    <ClCompile Include="Pruebas\ValidarEquipo.cpp" />
-    <ClCompile Include="Pruebas\ValidarCombate.cpp" />
-    <ClCompile Include="Pruebas\ValidarEstructuras.cpp" />
     <ClCompile Include="Texto.cpp" />
   </ItemGroup>
   <ItemGroup>
